@@ -44,6 +44,10 @@ case ${1} in
     DEVICE_BOOT_INI="${1}_boot.ini"
     [ -n "${2}" ] && DEVICE_UBOOT_BIN="$(get_build_dir u-boot-${1})/build/u-boot.bin.sd.bin.signed"
   ;;
+  Aquario_STV3000PLUS)
+    DEVICE_CFGLOAD="Generic_cfgload"  # used for generic image
+    DEVICE_DTB="device_trees/s4_s905w2_2g.dtb"
+  ;;
   Radxa_Zero)
     DEVICE_BOOT_LOGO="radxa-boot-logo.bmp.gz"
     DEVICE_DTB="device_trees/g12a_s905y2_radxa_zero.dtb"

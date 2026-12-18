@@ -98,6 +98,9 @@ for arg in $(cat /proc/cmdline); do
           *khadas_vim1s*)
             SUBDEVICE="Khadas_VIM1S"
             ;;
+          *aquario_stv3000plus*)
+            SUBDEVICE="Aquario_STV3000PLUS"
+            ;;
           *radxa_zero)
             SUBDEVICE="Radxa_Zero"
             ;;
